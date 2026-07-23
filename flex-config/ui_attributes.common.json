@@ -1684,7 +1684,6 @@
         }
       }
     },
-
     "features": {
       "activity_skill_filter": {
         "enabled": false,
